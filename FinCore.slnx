@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/BuildingBlocks/" />
+  <Folder Name="/Gateway/" />
+  <Folder Name="/Services/">
+    <Project Path="FinCore.AuthService/FinCore.AuthService.csproj" Id="4f4719ab-de60-4686-ac1b-6121ef128f5b" />
+    <Project Path="FinCore.CustomerService/FinCore.CustomerService.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="FinCore.CustomerService.Tests/FinCore.CustomerService.Tests.csproj" Id="2482569c-48a0-4ae6-9fcd-420db025d6fe" />
+  </Folder>
+</Solution>

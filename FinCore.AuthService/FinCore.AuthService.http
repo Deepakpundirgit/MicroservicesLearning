@@ -1,0 +1,6 @@
+@FinCore.AuthService_HostAddress = http://localhost:5226
+
+GET {{FinCore.AuthService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
